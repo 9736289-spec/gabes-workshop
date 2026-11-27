@@ -1,0 +1,62 @@
+[
+  {
+    "id": "game-1",
+    "title": "Hollow Knight",
+    "genre": "Metroidvania",
+    "price": 299,
+    "discount": 25,
+    "developer": "Team Cherry",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+    "description": "осліджуйте загадкове підземне королівство Hallownest."
+  },
+  {
+    "id": "game-2",
+    "title": "Stardew Valley",
+    "genre": "Simulation",
+    "price": 249,
+    "discount": 0,
+    "developer": "ConcernedApe",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+    "description": "Створіть власну ферму та насолоджуйтеся життям у затишному містечку."
+  },
+  {
+    "id": "game-3",
+    "title": "Celeste",
+    "genre": "Platformer",
+    "price": 329,
+    "discount": 40,
+    "developer": "Maddy Makes Games",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg",
+    "description": "опоможіть едлін підкорити гору Селеста."
+  },
+  {
+    "id": "game-4",
+    "title": "Hades",
+    "genre": "Roguelike",
+    "price": 499,
+    "discount": 20,
+    "developer": "Supergiant Games",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg",
+    "description": "Спробуйте втекти з підземного царства їда."
+  },
+  {
+    "id": "game-5",
+    "title": "Dead Cells",
+    "genre": "Roguelike",
+    "price": 399,
+    "discount": 15,
+    "developer": "Motion Twin",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
+    "description": "инамічний бойовий платформер із різноманітною зброєю."
+  },
+  {
+    "id": "game-6",
+    "title": "Terraria",
+    "genre": "Sandbox",
+    "price": 199,
+    "discount": 0,
+    "developer": "Re-Logic",
+    "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+    "description": "удуйте, досліджуйте та боріться з босами у величезному світі."
+  }
+]
